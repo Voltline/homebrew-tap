@@ -1,8 +1,8 @@
 class Simlease < Formula
   desc "Lease iOS simulators and devices to concurrent AI agents and scripts"
   homepage "https://github.com/Voltline/simlease"
-  url "https://github.com/Voltline/simlease/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "b8f6a3e2d5cc395ebb0f197850cc8ce50e5e19d509048c37f6cdcc5b2368b3ba"
+  url "https://github.com/Voltline/simlease/archive/refs/tags/v0.1.2.tar.gz"
+  sha256 "9dc44edf4a79348daa7a28a90b5716cf93fc3b830b30cd76e444fb5c4b076fb7"
   license "MIT"
 
   depends_on xcode: ["16.0", :build]
